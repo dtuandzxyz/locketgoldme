@@ -42,7 +42,7 @@
             <key>PayloadDescription</key>
             <string>Configures device to use NextDNS (94a485)</string>
             <key>PayloadDisplayName</key>
-            <string>LocketGold💛 - DNS</string>
+            <string>LocketGold💛</string>
             <key>PayloadIdentifier</key>
             <string>xyz.dinhtunz.dns.locketgold</string>
             <key>PayloadType</key>
@@ -54,13 +54,13 @@
         </dict>
     </array>
     <key>PayloadDescription</key>
-    <string>Tính năng chính: Giữ Locket Gold 💛 (NextDNS 94a485)
+    <string>Tính năng chính: Giữ Locket Gold 💛
 Cam kết:
 ✅ Không ảnh hưởng hiệu năng
 ✅ Không làm nóng máy
 ✅ Không thu thập thông tin mạng</string>
     <key>PayloadDisplayName</key>
-    <string>LocketGold💛 - DNS</string>
+    <string>LocketGold💛</string>
     <key>PayloadIdentifier</key>
     <string>xyz.dinhtunz.profile.locketdns</string>
     <key>PayloadOrganization</key>
