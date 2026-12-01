@@ -1,0 +1,18 @@
+# Cấu hình mẫu cho Nginx khi host thư mục locketgoldme
+server {
+    listen 80;
+    server_name locketgoldme.example.com;
+    root /var/www/locketgoldme;
+    index index.html;
+
+    location = /LocketGoldDNS-dinhtunz.mobileconfig {
+        default_type application/x-apple-aspen-config;
+        add_header Content-Disposition 'attachment; filename="LocketGoldDNS-dinhtunz.mobileconfig"';
+        add_header X-Content-Type-Options "nosniff";
+        add_header Cache-Control "public, max-age=300";
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}
